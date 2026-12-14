@@ -1,4 +1,4 @@
-# Hola 👋, soy Fräi
+# Hello 🐱👋, soy Fräi
 
 ### Vita effluit, tu efflue
 
