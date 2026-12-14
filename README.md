@@ -4,7 +4,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=zFrai&label=Visitas%20al%20perfil&color=0e75b6&style=flat" alt="Visitas al perfil" /> </p>
 
-- 🔭 Ahora estoy trabajando en **App BarCraft para Android.
+- 🔭 Ahora estoy trabajando en **App BarCraft para Android &
 Juego Tower Defense - Soulslike**
 
 - 🌱 Ahora estoy aprendiendo **Java, Kotlin, Python**
